@@ -1,0 +1,19 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+body{background:#f5f7fa}
+.hotel-card{transition:0.3s;cursor:pointer;height:100%}
+.hotel-card:hover{transform:translateY(-4px)}
+.hotel-card .card-title{font-size:1.05rem}
+.search-results-grid{margin-right:0;margin-left:0}
+.section-title{font-weight:700;margin:2rem 0 1rem}
+.loading-panel{min-height:45vh;display:flex;align-items:center;justify-content:center;gap:0.75rem;color:#495057}
+.search-button-col{display:flex;align-items:flex-end}
+.payment-section{border:1px solid #e4e7ec;border-radius:6px;padding:1rem;background:#fff}
+.payment-option{border:2px solid #3d9cff;border-radius:4px;padding:1rem;margin-top:1rem}
+.booking-summary{position:sticky;top:1rem}
+.reservation-card{position:relative;border:2px solid #333;border-radius:0;background:#fff;min-height:280px}
+.reservation-card .card-body{padding:1rem 1rem 0.8rem}
+.reservation-image{display:block;width:70%;height:90px;margin:0 auto 0.75rem;object-fit:cover;border:1px solid #999}
+.reservation-title-box{width:70%;margin:0 auto;border:1px solid #333;text-align:center;padding:0.15rem 0.5rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.reservation-details{border:1px solid #333;margin-top:0.8rem;padding:0.55rem 0.6rem;font-size:0.95rem;line-height:1.25}
+.reservation-details div{display:grid;grid-template-columns:7.5rem 1fr}
+.reservation-delete{position:absolute;right:-2px;bottom:-2px;width:24px;height:24px;padding:0;border-radius:0;font-weight:700;line-height:1}
