@@ -1,4 +1,4 @@
-# CS391 Project 2
+# CS391 Project 2 - Hotel Reservation App
 
 ## Start Project
 
